@@ -1,0 +1,5 @@
+<p>parentcomponent works!</p>
+<app-childcomponent [userData]="user"></app-childcomponent>
+<p>user Name:{{user.name}}</p>
+<p>user age:{{user.age}}</p>
+<app-childcomponent (notifyParent)=" receiveNotification($event)"></app-childcomponent>
